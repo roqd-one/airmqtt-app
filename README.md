@@ -41,9 +41,8 @@ AirMQTT is a native MQTT client for iOS, iPadOS, and macOS. It is built for moni
 
 - Website: https://airmqtt.online/
 - App Store: https://apps.apple.com/es/app/airmqtt/id6745257530
-- Portfolio page: https://roqd.one/p/airmqtt
+- Portfolio page: https://stargap.one/products/airmqtt
 - GitHub repo: https://github.com/roqd-one/airmqtt-app
-- Main portfolio: https://roqd.one/
 - GitHub profile: https://github.com/roqd-one
 
 ## Suggested GitHub topics
@@ -74,8 +73,6 @@ AirMQTT is actively developed, but the application source code is private.
 - [PostFox](https://github.com/roqd-one/postfox)
 - [AlcoList](https://github.com/roqd-one/alcolist)
 - [NowAgo](https://github.com/roqd-one/nowago)
-- [OrbiDeck](https://github.com/roqd-one/orbideck)
+- [StoreProof](https://github.com/roqd-one/storeproof)
 - [LumiGap](https://github.com/roqd-one/lumigap-poker-ai)
 
----
-Part of the public product portfolio at https://roqd.one/
